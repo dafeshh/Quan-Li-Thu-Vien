@@ -1,0 +1,112 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>QuanLyThuVien</RootNamespace>
+    <AssemblyName>QuanLyThuVien</AssemblyName>
+    <LangVersion>7.3</LangVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.102.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="frmDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDangNhap.Designer.cs">
+      <DependentUpon>frmDangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmDanhMuc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDanhMuc.Designer.cs">
+      <DependentUpon>frmDanhMuc.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmDauSach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDauSach.Designer.cs">
+      <DependentUpon>frmDauSach.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmDocGia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDocGia.Designer.cs">
+      <DependentUpon>frmDocGia.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmDocGiaPortal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDocGiaPortal.Designer.cs">
+      <DependentUpon>frmDocGiaPortal.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDoiMatKhau.Designer.cs">
+      <DependentUpon>frmDoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmKhoiTaoAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmKhoiTaoAdmin.Designer.cs">
+      <DependentUpon>frmKhoiTaoAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmMDI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmMDI.Designer.cs">
+      <DependentUpon>frmMDI.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmMuonSach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmMuonSach.Designer.cs">
+      <DependentUpon>frmMuonSach.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmNhanVien.Designer.cs">
+      <DependentUpon>frmNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmPhieuPhat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmPhieuPhat.Designer.cs">
+      <DependentUpon>frmPhieuPhat.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmQuyDinh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmQuyDinh.Designer.cs">
+      <DependentUpon>frmQuyDinh.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmThongKe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmThongKe.Designer.cs">
+      <DependentUpon>frmThongKe.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmTraSach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmTraSach.Designer.cs">
+      <DependentUpon>frmTraSach.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+</Project>
